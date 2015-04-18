@@ -1,6 +1,1 @@
 How to branch?
-
-Anja
-One Masterbranch, many Feature Branches.
-The Feature Branch gets tested before merging into master.
-Deployment do not need an own one, because of the Softlinks to "xy-dev.py". They can be done on Server.
