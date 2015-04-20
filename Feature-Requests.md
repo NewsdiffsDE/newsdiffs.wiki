@@ -10,3 +10,25 @@
 * comment section(Nice-to Have)
 * most discussed(Nice-to Have)
 * most viewed(Nice-to Have)
+
+Must have:
+* documentation in english / filled wiki
+* search(advance search - more search options)
+* fully responsive new design
+* filter options
+* tags
+* share options
+* highlights
+* categories
+* compare all changes
+* new logo
+
+Should have:
+* rss feeds
+* most discussed changes in articles
+* comments
+
+Nice to have:
+* contact form for new scrapers / request form
+* opening links in iframe to highlight the changed text
+* chrome/firefox plugins
