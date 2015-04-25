@@ -1,4 +1,4 @@
-A collection of all ideas. All ~ ~Features~ ~ were not excepted.
+A collection of all ideas. All -(Features)- were not excepted.
 
 Must have:
 * documentation in english / filled wiki
