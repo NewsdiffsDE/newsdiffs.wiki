@@ -1,7 +1,7 @@
 Every feature, or fixing gets a new branch, named like:
 * Backend/ParserXy
 * Frontend/responsiveSearch
-* BugFix/-Issue_ID-
+* BugFix/Issue_ID
 
 If you finished your development and testing, push the branch and create a PullRequest.
 Assign this PullRequest to a collaborator who do testing and CodeReview of your stuff.
