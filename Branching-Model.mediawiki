@@ -8,6 +8,6 @@ Assign this PullRequest to a collaborator who do testing and CodeReview of your 
 After an interation while all bugs which might have occured got fixed, the collaborator kann finally test and merge it into the Dev-Branch.
 
 This Dev-Branch gets pulled from our Productive-Server, so everybody is able to test the Dev-Version.
-If we discover bugs, a new fixing branch have to be opened, with the name of the GitHub-Issue-ID
+If we discover bugs, a new fixing branch have to be opened, with the name of the GitHub-Issue-ID.
 
 From time-to-time, a version gets pulled for the productive site of Newsdiffs. 
