@@ -1,4 +1,4 @@
-A collection of all ideas. All <del>Features</del> were not excepted.
+A collection of all ideas. All <del>Features</del> were rejected by the Product Owner.
 
 Must have:
 * documentation in english / filled wiki
