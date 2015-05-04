@@ -10,4 +10,4 @@ After an interation while all bugs which might have occured got fixed, the colla
 This Dev-Branch gets pulled from our Productive-Server, so everybody is able to test the Dev-Version.
 If we discover bugs, a new fixing branch have to be opened, with the name of the GitHub-Issue-ID.
 
-From time-to-time, a version gets pulled for the productive site of Newsdiffs. 
+From time-to-time, a version gets pulled for the productive site of Newsdiffs into Live-Branch. 
