@@ -2,7 +2,7 @@ A collection of all ideas. All <del>Features</del> were rejected by the Product 
 
 Must have:
 * documentation in english / filled wiki
-* Documentation for Dummys - in german Language, to install & use newsdiffs 
+* (TRELLO) Documentation for Dummys - in German Language, to install & use newsdiffs 
 * search(advance search - more search options)
 * (TRELLO) fully responsive new design
 * filter options
