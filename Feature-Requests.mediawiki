@@ -4,22 +4,22 @@ Must have:
 * documentation in english / filled wiki
 * Documentation for Dummys - in german Language, to install & use newsdiffs 
 * search(advance search - more search options)
-* fully responsive new design
+* (TRELLO) fully responsive new design
 * filter options
 * tags
-* share options
+* (TRELLO) share options
 * highlights
-* categories
-* compare all changes
-* new logo
+* (TRELLO) categories
+* (TRELLO) compare all changes
+* (TRELLO) new logo
 
 Should have:
 * rss feeds
 * <del>most discussed changes in articles</del>
 * <del>comments</del>
 * Trending - what's hot now 
-* division by categories/topics 
-* search by keyword/URL/News portal/Date - find articles & changes regarding a certain topic, order results -> biggest changes first
+* (TRELLO) division by categories/topics 
+* (TRELLO) search by keyword/URL/News portal/Date - find articles & changes regarding a certain topic, order results -> biggest changes first
 
 Nice to have:
 * contact form for new scrapers / request form
