@@ -6,7 +6,7 @@ Congratulations. All you need to know, is written down here.
     self.date = article creation date
     self.title = article headline
     self.byline = author of this spezific article
-    self.body = article itsself without adds oder site-links
+    self.body = article itsself without ads oder site-links
     self.real_article = If set to False, ignore this article
 
 ### Currently unused, but useful
@@ -61,11 +61,17 @@ Congratulations. All you need to know, is written down here.
             #article content
             div = soup.find('div', 'article-body')
 
+            # if there is no article-text, it is no article. Continue with the next one
             if div is None:
                 self.real_article = False
                 return     
    
             # find and modify this function in BaseParser
-            div = self.remove_non_content(div)         
+            div = self.remove_non_content(div)     
+
+            # removes additional content which we don't want to use 
+            map(lambda x: x.extract(), div.findAll('div', {'class':'ad'})) 
+
+            # concatenates all paraphrases to one text  
             self.body = '\n' + '\n\n'.join([x.getText() for x in div.childGenerator()
                                             if isinstance(x, Tag) and x.name == 'p'])
