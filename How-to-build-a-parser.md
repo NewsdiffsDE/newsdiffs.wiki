@@ -63,8 +63,9 @@ Congratulations. All you need to know, is written down here.
 
             if div is None:
                 self.real_article = False
-                return        
-
-            div = self.remove_non_content(div)         # find and modify this function in BaseParser
+                return     
+   
+            # find and modify this function in BaseParser
+            div = self.remove_non_content(div)         
             self.body = '\n' + '\n\n'.join([x.getText() for x in div.childGenerator()
                                             if isinstance(x, Tag) and x.name == 'p'])
