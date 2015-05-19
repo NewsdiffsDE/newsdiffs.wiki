@@ -61,7 +61,7 @@ Congratulations. All you need to know, is written down here.
             #article content
             div = soup.find('div', 'article-body')
 
-            # if there is no article-text, it is no article. Continue with the next one
+            # if there is no article-text, continue with the next one
             if div is None:
                 self.real_article = False
                 return     
