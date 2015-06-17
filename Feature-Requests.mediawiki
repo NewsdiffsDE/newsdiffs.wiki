@@ -31,3 +31,4 @@ Nice to have:
 
 Suggestions / Yet To Be Discussed:
 * F.A.Q. section (for easy explanation of the idea behind newsdiffs, etc.)
+* Tag Cloud via Hot Topics -> unter Entdecken "Vorschlagspielsplatz"
