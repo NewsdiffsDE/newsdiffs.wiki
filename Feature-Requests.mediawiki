@@ -18,17 +18,13 @@ Should have:
 * Trending - what's hot now 
 * (TRELLO) division by categories/topics 
 * (TRELLO) search by keyword/URL/News portal/Date - find articles & changes regarding a certain topic, order results -> biggest changes first
+* order articles
 
 Nice to have:
 * contact form for new scrapers / request form
 * opening links in iframe to highlight the changed text
 * Chrome Plugin - to display changes on the current article I read / to signalize whether tracked changes are available for the current URL
-* most viewed
-* most discussed
-* order articles - by number of hits 
 
-Not relevant:
-* (TRELLO) Documentation for Dummys - in German Language, to install & use newsdiffs 
 
 Suggestions / Yet To Be Discussed:
 * F.A.Q. section (for easy explanation of the idea behind newsdiffs, etc.)
