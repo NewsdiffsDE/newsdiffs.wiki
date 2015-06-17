@@ -2,15 +2,13 @@ A collection of all ideas. All <del>Features</del> were rejected by the Product 
 
 Must have:
 * documentation in english / filled wiki
-* (TRELLO) Documentation for Dummys - in German Language, to install & use newsdiffs 
-* search(advance search - more search options)
+* search(advanced search - more search options)
 * (TRELLO) fully responsive new design
-* filter options
-* tags
+* filter options: most recent and most changed (instead of most relevant)
 * (TRELLO) share options
 * highlights
-* (TRELLO) categories
-* (TRELLO) compare all changes
+* (TRELLO) categories/tags
+* (TRELLO) compare all changes (compare newest to oldest version?)
 * (TRELLO) new logo
 
 Should have:
@@ -28,6 +26,9 @@ Nice to have:
 * most viewed
 * most discussed
 * order articles - by number of hits 
+
+Not relevant:
+* (TRELLO) Documentation for Dummys - in German Language, to install & use newsdiffs 
 
 Suggestions / Yet To Be Discussed:
 * F.A.Q. section (for easy explanation of the idea behind newsdiffs, etc.)
