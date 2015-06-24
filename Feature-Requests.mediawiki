@@ -21,7 +21,7 @@ Should have:
 * order articles
 
 Nice to have:
-* contact form for new scrapers / request form
+* <del>contact form for new scrapers / request form</del>
 * opening links in iframe to highlight the changed text
 * Chrome Plugin - to display changes on the current article I read / to signalize whether tracked changes are available for the current URL
 
