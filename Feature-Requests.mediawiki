@@ -12,7 +12,7 @@ Must have:
 * (TRELLO) new logo
 
 Should have:
-* rss feeds
+* <del>rss feeds</del>
 * <del>most discussed changes in articles</del>
 * <del>comments</del>
 * Trending - what's hot now 
