@@ -1,5 +1,5 @@
 # write to database
-scraper -> def update_article(article)
+scraper.py -> def update_article(article)
 
 
 # form
