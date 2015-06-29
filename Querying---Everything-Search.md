@@ -1,2 +1,0 @@
-# form
-get method à la `<form method="get" action="{% url 'article_history' %}">` -> unter urls.py als `url(r'^article-history/(?P<urlarg>.*)$', 'frontend.views.article_history', name='article_history')`
