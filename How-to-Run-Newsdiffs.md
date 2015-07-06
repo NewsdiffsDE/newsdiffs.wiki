@@ -21,7 +21,8 @@ This assures that the needed versions are installed.
 The inital setup initiates the Newsdiffs project. You have to run these commands despite the environment you are working with. 
 
 ```bash
-$ python website/manage.py syncdb && python website/manage.py migrate $ mkdir articles
+$ python website/manage.py syncdb && python website/manage.py migrate 
+$ mkdir articles
 ```
 
 ## Running NewsDiffs Locally
