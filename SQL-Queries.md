@@ -8,3 +8,8 @@ To list the number of versions from one Article
 
 `SELECT id, article_id from version`
 `where article_id = 3409`
+
+
+`SELECT SUM( title ) AS sum, title, id`
+`FROM  `version` `
+`GROUP BY title`
